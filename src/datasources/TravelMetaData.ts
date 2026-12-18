@@ -59,6 +59,13 @@ export const worldMapOnlyDots = [
 		country: { name: "Germany", id: 276 },
 		dots: ["6.9592735, 50.9379608"],
 	},
+	{
+		country: { name: "Spain", id: 724 },
+		dots: [
+			"-8.6319224, 42.1855616",
+			"-8.4253374, 42.8217154",
+		],
+	},
 ];
 
 export const travelVideoMetaData: TravelVideoMetaData[] = [
@@ -4428,7 +4435,6 @@ export const travelVideoMetaData: TravelVideoMetaData[] = [
 			],
 		},
 	},
-	
 	{
 		title: "Ukraine",
 		year: 2026,
@@ -4527,6 +4533,73 @@ export const travelVideoMetaData: TravelVideoMetaData[] = [
 				{
 					title: "Launching a Tactical Nuke",
 					timecode: 651,
+				},
+			],
+		},
+	},
+	{
+		title: "Malta & Portugal",
+		year: 2026,
+		hostedLink: "maltaportugal",
+		link: "malta-and-portugal",
+		restricted: false,
+		backupLink: "https://drive.google.com/drive/folders/1tYLkG7POW29TQWklajfqPFYSO9ZbhWH3?usp=sharing",
+		extras: {
+			subtitles: ["English"],
+			countries: [
+				{ name: "Malta", id: 470 },
+				{ name: "Portugal", id: 620 },
+			],
+			dots: [
+				"14.4, 35.9",
+				"-8.5856657, 37.1361192",
+				"-9.15, 38.75",
+				"-8.6291, 41.1579",
+			],
+			trailer: "maltaportugaltrailer",
+			scorecard: {
+				affordability: [7, 7],
+				food: [8, 9],
+				hospitality: [4, 5],
+				safety: [10, 10],
+				accessibility: [7, 8],
+				video: [3, 3],
+				beauty: [3, 6]
+			},
+			finalScore: 5,
+			advice: {
+				travelLength: "3 Days Malta / 1 week Portugal",
+				currency: "Euro EUR",
+				season: "May - September",
+				dailyBudget: "$100usd",
+			},
+			travelAdvisory: {
+				link: "https://www.smartraveller.gov.au/destinations/Europe",
+				advice: Advisory.Level1,
+			},
+			music: [
+				{
+					title: "Friend Like Me - Alladin",
+					link: "https://music.youtube.com/watch?v=pF4OH-6NgFY&si=Jcfb_d_H_HlbQaBa&drli=1",
+				},
+				{
+					title: "Come Alive - The Greatest Showman",
+					link: "https://music.youtube.com/watch?v=mciFWK3huE8&si=dTuBa7ABdB6vSjOH&drli=1",
+				},
+				{
+					title: "Follow the Yellow Brick Road - The Wizard of Oz",
+					link: "https://music.youtube.com/watch?v=hZNCp4L-eWI&si=uvV0_xGcVyVSviPU&drli=1",
+				},
+				{
+					title: "Over the Rainbow - The Wizard of Oz",
+					link: "https://music.youtube.com/watch?v=vvdBUhToZ0k&si=eeFPgf232llz1OkO&drli=1",
+				},
+				
+			],
+			highlights: [
+				{
+					title: "El Camino",
+					timecode: 310,
 				},
 			],
 		},
