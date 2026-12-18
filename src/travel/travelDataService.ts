@@ -2,6 +2,7 @@ import { isClientSide } from "../../utils/isClientSide";
 import {
 	insecureRestrictionKey,
 	travelVideoMetaData,
+	worldMapOnlyDots,
 } from "../datasources/TravelMetaData";
 import { Advisory, TravelVideoMetaData } from "./types";
 
@@ -93,10 +94,12 @@ export function allCountriesList() {
 
 export const countTotalCountries = () => {
 	let totalCountries = 0;
+	const videoCountryIds = new Set<number>();
 
 	travelVideoMetaData.forEach((video) => {
 		if (video.extras && video.extras.countries) {
 			totalCountries += video.extras.countries.length;
+			video.extras.countries.forEach(({ id }) => videoCountryIds.add(id));
 
 			if (video.extras?.deductCountryCount) {
 				totalCountries -= video.extras?.deductCountryCount;
@@ -104,7 +107,13 @@ export const countTotalCountries = () => {
 		}
 	});
 
-	return totalCountries;
+	const mapOnlyCountryIds = new Set(
+		worldMapOnlyDots
+			.map(({ country }) => country.id)
+			.filter((id) => !videoCountryIds.has(id)),
+	);
+
+	return totalCountries + mapOnlyCountryIds.size;
 };
 
 // ~~~~~~~~~~~~~~~~

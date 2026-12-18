@@ -66,6 +66,10 @@ export const worldMapOnlyDots = [
 			"-8.4253374, 42.8217154",
 		],
 	},
+	{
+		country: { name: "Poland", id: 616 },
+		dots: ["19.9445, 50.0647"],
+	},
 ];
 
 export const travelVideoMetaData: TravelVideoMetaData[] = [
@@ -3410,6 +3414,7 @@ export const travelVideoMetaData: TravelVideoMetaData[] = [
 		backupLink:
 			"https://drive.google.com/drive/folders/1go-otWd7v6xXLtbt0UFKk5_ZtEZRgjEH?usp=sharing",
 		extras: {
+			deductCountryCount: 1,
 			countries: [{ name: "China", id: 156 }],
 			dots: [
 				"113.2905485, 23.3561718",
@@ -4539,7 +4544,7 @@ export const travelVideoMetaData: TravelVideoMetaData[] = [
 	},
 	{
 		title: "Malta & Portugal",
-		year: 2026,
+		year: 2027,
 		hostedLink: "maltaportugal",
 		link: "malta-and-portugal",
 		restricted: false,
