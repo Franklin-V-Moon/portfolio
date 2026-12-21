@@ -4269,6 +4269,7 @@ export const travelVideoMetaData: TravelVideoMetaData[] = [
 					timecode: 690,
 				},
 			],
+			tags: ["John Meredith"]
 		},
 	},
 	{
@@ -4378,6 +4379,7 @@ export const travelVideoMetaData: TravelVideoMetaData[] = [
 					timecode: 660,
 				},
 			],
+			tags: ["Ester Higashi"],
 		},
 	},
 	{
@@ -4438,6 +4440,7 @@ export const travelVideoMetaData: TravelVideoMetaData[] = [
 					timecode: 157,
 				},
 			],
+			tags: ["Claire Dubouilh Marino", "Paris Hailwood"],
 		},
 	},
 	{
@@ -4540,7 +4543,9 @@ export const travelVideoMetaData: TravelVideoMetaData[] = [
 					timecode: 651,
 				},
 			],
+			tags: ["John Meredith", "Caleb Price"],
 		},
+		
 	},
 	{
 		title: "Malta & Portugal",
@@ -4607,6 +4612,7 @@ export const travelVideoMetaData: TravelVideoMetaData[] = [
 					timecode: 310,
 				},
 			],
+			tags: ["Ester Higashi", "Caleb Price"],
 		},
 	},
 ];
